@@ -51,7 +51,6 @@ Các script trong `tien_xu_ly/`, `notebooks/` và `toi_uu_v1/` được giữ ng
 
 ## Phần chưa có trong kho
 
-- Hai script `11_task1_formula_models.py` và `12_task1_shortlist_classifier.py` của lần chạy v1 (Bảng 4.3, 4.6 và 4.7 trong báo cáo). Kết quả của lần chạy này được báo cáo nguyên trạng.
 - Các tệp OpenStreetMap gốc, do dung lượng lớn.
 
 ## Demo
